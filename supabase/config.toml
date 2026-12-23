@@ -1,0 +1,24 @@
+project_id = "wtfeels"
+
+[auth]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+otp_length = 6
+otp_expiry = 600
+
+[auth.email.template.magic_link]
+subject = "Your What The Feels code"
+content_path = "./supabase/templates/code.html"
+
+[auth.email.template.confirmation]
+subject = "Your What The Feels code"
+content_path = "./supabase/templates/code.html"
+
+# Both functions check the caller themselves, which also works with the new signing keys.
+[functions.companion]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false

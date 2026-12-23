@@ -1,0 +1,1831 @@
+[
+ {
+  "id": "joy",
+  "name": "Joy",
+  "color": "#FFC94A",
+  "means": "Something feels good. It's worth a moment.",
+  "children": [
+   {
+    "id": "joy.content",
+    "name": "Content",
+    "means": "A quiet kind of good, like a slow morning with nowhere to be.",
+    "ask": "What feels good right now?",
+    "words": [
+     "content",
+     "happy",
+     "good",
+     "fine",
+     "pleased"
+    ],
+    "children": [
+     {
+      "id": "joy.content.satisfied",
+      "name": "Satisfied",
+      "means": "A full, settled feeling, like closing a book you loved.",
+      "words": [
+       "satisfied",
+       "fulfilled"
+      ]
+     },
+     {
+      "id": "joy.content.grateful",
+      "name": "Grateful",
+      "means": "Noticing something or someone that made life a bit better.",
+      "words": [
+       "grateful",
+       "thankful",
+       "blessed",
+       "lucky"
+      ]
+     },
+     {
+      "id": "joy.content.cosy",
+      "name": "Cosy",
+      "means": "Warm and tucked in, like rain outside and tea in your hands.",
+      "words": [
+       "cosy",
+       "cozy",
+       "snug",
+       "comfortable"
+      ]
+     }
+    ],
+    "starters": [
+     "Something small",
+     "The people I'm with",
+     "Having time",
+     "I got something done"
+    ]
+   },
+   {
+    "id": "joy.playful",
+    "name": "Playful",
+    "means": "Light, silly and up for something.",
+    "ask": "What's bringing this out in you?",
+    "words": [
+     "playful",
+     "fun"
+    ],
+    "children": [
+     {
+      "id": "joy.playful.amused",
+      "name": "Amused",
+      "means": "Something made you smile, even if nobody else would get it.",
+      "words": [
+       "amused",
+       "funny",
+       "laughing",
+       "giggly"
+      ]
+     },
+     {
+      "id": "joy.playful.mischievous",
+      "name": "Mischievous",
+      "means": "A little urge to stir things up, in a fun way.",
+      "words": [
+       "mischievous",
+       "cheeky",
+       "naughty"
+      ]
+     },
+     {
+      "id": "joy.playful.carefree",
+      "name": "Carefree",
+      "means": "For now, the usual worries are somewhere else.",
+      "words": [
+       "carefree",
+       "lighthearted",
+       "free"
+      ]
+     }
+    ],
+    "starters": [
+     "A person",
+     "Good news",
+     "A day off",
+     "No reason at all"
+    ]
+   },
+   {
+    "id": "joy.proud",
+    "name": "Proud",
+    "means": "A warm glow about something you did or who you're becoming.",
+    "ask": "What are you proud of?",
+    "words": [
+     "proud"
+    ],
+    "children": [
+     {
+      "id": "joy.proud.accomplished",
+      "name": "Accomplished",
+      "means": "You did the thing. Big or small, it counts.",
+      "words": [
+       "accomplished",
+       "achieved",
+       "successful"
+      ]
+     },
+     {
+      "id": "joy.proud.confident",
+      "name": "Confident",
+      "means": "A steady sense that you can handle this.",
+      "words": [
+       "confident",
+       "capable",
+       "strong",
+       "powerful"
+      ]
+     },
+     {
+      "id": "joy.proud.worthy",
+      "name": "Worthy",
+      "means": "Feeling good about being you, with nothing to prove.",
+      "words": [
+       "worthy",
+       "valued",
+       "enough",
+       "respected"
+      ]
+     }
+    ],
+    "starters": [
+     "Something I finished",
+     "Something I stood up for",
+     "How far I've come",
+     "Someone I love"
+    ]
+   },
+   {
+    "id": "joy.loving",
+    "name": "Loving",
+    "means": "Your heart feels soft towards someone or something.",
+    "ask": "Who or what is on your mind?",
+    "words": [
+     "loving",
+     "love",
+     "loved",
+     "in love"
+    ],
+    "children": [
+     {
+      "id": "joy.loving.tender",
+      "name": "Tender",
+      "means": "A gentle, careful kind of love, like watching someone sleep.",
+      "words": [
+       "tender",
+       "soft",
+       "gentle"
+      ]
+     },
+     {
+      "id": "joy.loving.affectionate",
+      "name": "Affectionate",
+      "means": "Wanting to hug someone, or just sit close.",
+      "words": [
+       "affectionate",
+       "fond",
+       "warm"
+      ]
+     },
+     {
+      "id": "joy.loving.devoted",
+      "name": "Devoted",
+      "means": "Being all in, on the easy days and the hard ones.",
+      "words": [
+       "devoted",
+       "committed",
+       "loyal"
+      ]
+     }
+    ],
+    "starters": [
+     "My partner",
+     "My family",
+     "A friend",
+     "An animal I love"
+    ]
+   },
+   {
+    "id": "joy.excited",
+    "name": "Excited",
+    "means": "A bubbly feeling about something that's coming.",
+    "ask": "What are you looking forward to?",
+    "words": [
+     "excited",
+     "joyful",
+     "delighted"
+    ],
+    "children": [
+     {
+      "id": "joy.excited.eager",
+      "name": "Eager",
+      "means": "You can hardly wait to get started.",
+      "words": [
+       "eager",
+       "keen",
+       "cant wait"
+      ]
+     },
+     {
+      "id": "joy.excited.inspired",
+      "name": "Inspired",
+      "means": "A spark of an idea that won't leave you alone.",
+      "words": [
+       "inspired",
+       "creative",
+       "motivated"
+      ]
+     },
+     {
+      "id": "joy.excited.thrilled",
+      "name": "Thrilled",
+      "means": "So happy it's hard to sit still.",
+      "words": [
+       "thrilled",
+       "ecstatic",
+       "elated",
+       "overjoyed"
+      ]
+     }
+    ],
+    "starters": [
+     "A plan",
+     "Seeing someone",
+     "Something new",
+     "A chance I've been given"
+    ]
+   }
+  ],
+  "more": [
+   "What part do you want to remember?",
+   "Who would you like to share this with?",
+   "What helped this happen?",
+   "Is there a way to have a little more of it?"
+  ]
+ },
+ {
+  "id": "surprise",
+  "name": "Surprise",
+  "color": "#FF9E66",
+  "means": "Something happened that you didn't see coming.",
+  "children": [
+   {
+    "id": "surprise.startled",
+    "name": "Startled",
+    "means": "A jolt, like a loud noise in a quiet room.",
+    "ask": "What happened?",
+    "words": [
+     "startled",
+     "surprised"
+    ],
+    "children": [
+     {
+      "id": "surprise.startled.shocked",
+      "name": "Shocked",
+      "means": "It hasn't sunk in yet, and that's normal.",
+      "words": [
+       "shocked",
+       "stunned",
+       "disbelief"
+      ]
+     },
+     {
+      "id": "surprise.startled.jumpy",
+      "name": "Jumpy",
+      "means": "Your body is still on alert, even though it's over.",
+      "words": [
+       "jumpy",
+       "twitchy"
+      ]
+     },
+     {
+      "id": "surprise.startled.dismayed",
+      "name": "Dismayed",
+      "means": "That sinking feeling when something isn't what you'd hoped.",
+      "words": [
+       "dismayed",
+       "taken aback"
+      ]
+     }
+    ],
+    "starters": [
+     "Some news",
+     "Something someone said",
+     "A sudden change",
+     "Something I saw"
+    ]
+   },
+   {
+    "id": "surprise.confused",
+    "name": "Confused",
+    "means": "Things don't quite add up yet.",
+    "ask": "What feels unclear?",
+    "words": [
+     "confused",
+     "unsure",
+     "dont know"
+    ],
+    "children": [
+     {
+      "id": "surprise.confused.puzzled",
+      "name": "Puzzled",
+      "means": "You're turning it over and there's a piece missing.",
+      "words": [
+       "puzzled",
+       "perplexed",
+       "baffled"
+      ]
+     },
+     {
+      "id": "surprise.confused.disoriented",
+      "name": "Disoriented",
+      "means": "A bit lost, like waking up in a strange room.",
+      "words": [
+       "disoriented",
+       "lost",
+       "out of it"
+      ]
+     },
+     {
+      "id": "surprise.confused.torn",
+      "name": "Torn",
+      "means": "Wanting two things that don't fit together.",
+      "words": [
+       "torn",
+       "conflicted",
+       "mixed",
+       "ambivalent"
+      ]
+     }
+    ],
+    "starters": [
+     "What someone meant",
+     "What I want",
+     "What to do next",
+     "How I really feel"
+    ]
+   },
+   {
+    "id": "surprise.amazed",
+    "name": "Amazed",
+    "means": "Something was better or bigger than you imagined.",
+    "ask": "What amazed you?",
+    "words": [
+     "amazed",
+     "astonished"
+    ],
+    "children": [
+     {
+      "id": "surprise.amazed.awestruck",
+      "name": "Awestruck",
+      "means": "Feeling small in the best way, like under a sky full of stars.",
+      "words": [
+       "awestruck",
+       "awe",
+       "in awe"
+      ]
+     },
+     {
+      "id": "surprise.amazed.wonderstruck",
+      "name": "Wonderstruck",
+      "means": "Seeing something as if for the first time.",
+      "words": [
+       "wonderstruck",
+       "wonder",
+       "magical"
+      ]
+     },
+     {
+      "id": "surprise.amazed.fascinated",
+      "name": "Fascinated",
+      "means": "You could look at this, or think about it, for hours.",
+      "words": [
+       "fascinated",
+       "captivated",
+       "absorbed"
+      ]
+     }
+    ],
+    "starters": [
+     "Something I saw",
+     "Something someone did",
+     "Something I learned",
+     "Something I did"
+    ]
+   },
+   {
+    "id": "surprise.curious",
+    "name": "Curious",
+    "means": "A gentle pull to know more.",
+    "ask": "What are you wondering about?",
+    "words": [
+     "curious"
+    ],
+    "children": [
+     {
+      "id": "surprise.curious.intrigued",
+      "name": "Intrigued",
+      "means": "Something caught your eye and you want to look closer.",
+      "words": [
+       "intrigued",
+       "interested"
+      ]
+     },
+     {
+      "id": "surprise.curious.questioning",
+      "name": "Questioning",
+      "means": "Something you were sure of doesn't feel so sure now.",
+      "words": [
+       "questioning",
+       "wondering",
+       "doubting"
+      ]
+     },
+     {
+      "id": "surprise.curious.adventurous",
+      "name": "Adventurous",
+      "means": "In the mood to try something you've never done.",
+      "words": [
+       "adventurous",
+       "daring",
+       "bold"
+      ]
+     }
+    ],
+    "starters": [
+     "A person",
+     "An idea",
+     "Myself",
+     "Something I noticed"
+    ]
+   },
+   {
+    "id": "surprise.moved",
+    "name": "Moved",
+    "means": "Something reached you, maybe more than you expected.",
+    "ask": "What touched you?",
+    "words": [
+     "moved",
+     "emotional"
+    ],
+    "children": [
+     {
+      "id": "surprise.moved.touched",
+      "name": "Touched",
+      "means": "A small kindness that went a long way.",
+      "words": [
+       "touched",
+       "seen",
+       "cared for"
+      ]
+     },
+     {
+      "id": "surprise.moved.stirred",
+      "name": "Stirred",
+      "means": "Something old or deep woke up, like hearing a song from years ago.",
+      "words": [
+       "stirred",
+       "nostalgic",
+       "sentimental"
+      ]
+     },
+     {
+      "id": "surprise.moved.humbled",
+      "name": "Humbled",
+      "means": "Quietly aware of how much others have given.",
+      "words": [
+       "humbled",
+       "humble"
+      ]
+     }
+    ],
+    "starters": [
+     "A kind act",
+     "A song or a story",
+     "A memory",
+     "Something someone said"
+    ]
+   }
+  ],
+  "more": [
+   "What did you expect to happen?",
+   "How has it changed the day?",
+   "Is there someone you want to tell?",
+   "What do you need while it sinks in?"
+  ]
+ },
+ {
+  "id": "anger",
+  "name": "Anger",
+  "color": "#F67F75",
+  "means": "Something doesn't feel okay. Anger is often how we notice.",
+  "children": [
+   {
+    "id": "anger.frustrated",
+    "name": "Frustrated",
+    "means": "You're trying, and it isn't working.",
+    "ask": "What's getting in the way?",
+    "words": [
+     "frustrated",
+     "annoyed",
+     "mad",
+     "angry"
+    ],
+    "children": [
+     {
+      "id": "anger.frustrated.irritated",
+      "name": "Irritated",
+      "means": "Small things are getting to you. Maybe it's been a long day.",
+      "words": [
+       "irritated",
+       "irritable",
+       "grumpy",
+       "cranky",
+       "bothered"
+      ]
+     },
+     {
+      "id": "anger.frustrated.restless",
+      "name": "Restless",
+      "means": "Can't settle, like you need to be somewhere else.",
+      "words": [
+       "restless",
+       "bored",
+       "impatient"
+      ]
+     },
+     {
+      "id": "anger.frustrated.stuck",
+      "name": "Stuck",
+      "means": "You want to move forward and can't see how yet.",
+      "words": [
+       "stuck",
+       "trapped",
+       "blocked"
+      ]
+     }
+    ],
+    "starters": [
+     "A person",
+     "Work",
+     "Something I can't fix",
+     "Myself"
+    ]
+   },
+   {
+    "id": "anger.furious",
+    "name": "Furious",
+    "means": "A big, hot feeling that takes up the whole room.",
+    "ask": "What set this off?",
+    "words": [
+     "furious",
+     "rage",
+     "livid"
+    ],
+    "children": [
+     {
+      "id": "anger.furious.enraged",
+      "name": "Enraged",
+      "means": "So angry it's hard to think. It will pass, even if it doesn't feel like it.",
+      "words": [
+       "enraged",
+       "raging",
+       "boiling"
+      ]
+     },
+     {
+      "id": "anger.furious.hostile",
+      "name": "Hostile",
+      "means": "Ready to push everyone away for a bit.",
+      "words": [
+       "hostile",
+       "aggressive"
+      ]
+     },
+     {
+      "id": "anger.furious.seething",
+      "name": "Seething",
+      "means": "Calm on the outside, boiling on the inside.",
+      "words": [
+       "seething",
+       "simmering",
+       "fuming"
+      ]
+     }
+    ],
+    "starters": [
+     "Something someone did",
+     "Something someone said",
+     "It built up slowly",
+     "I'm not sure yet"
+    ]
+   },
+   {
+    "id": "anger.resentful",
+    "name": "Resentful",
+    "means": "An old hurt that still stings when you think of it.",
+    "ask": "What's still bothering you?",
+    "words": [
+     "resentful",
+     "resentment"
+    ],
+    "children": [
+     {
+      "id": "anger.resentful.bitter",
+      "name": "Bitter",
+      "means": "Something unfair has stayed with you.",
+      "words": [
+       "bitter",
+       "sour"
+      ]
+     },
+     {
+      "id": "anger.resentful.envious",
+      "name": "Envious",
+      "means": "Someone has something you'd love too. It can point to what you want.",
+      "words": [
+       "envious",
+       "envy",
+       "jealous",
+       "jealousy"
+      ]
+     },
+     {
+      "id": "anger.resentful.unappreciated",
+      "name": "Unappreciated",
+      "means": "You did a lot, and it feels like nobody noticed.",
+      "words": [
+       "unappreciated",
+       "taken for granted",
+       "overlooked"
+      ]
+     }
+    ],
+    "starters": [
+     "I give more than I get",
+     "An apology I never got",
+     "It keeps happening",
+     "Someone else had it easier"
+    ]
+   },
+   {
+    "id": "anger.mistreated",
+    "name": "Mistreated",
+    "means": "Someone didn't treat you the way you'd want to be treated.",
+    "ask": "What happened?",
+    "words": [
+     "mistreated",
+     "wronged",
+     "unfair",
+     "cheated"
+    ],
+    "children": [
+     {
+      "id": "anger.mistreated.disrespected",
+      "name": "Disrespected",
+      "means": "Feeling brushed off or talked down to.",
+      "words": [
+       "disrespected",
+       "belittled",
+       "insulted"
+      ]
+     },
+     {
+      "id": "anger.mistreated.humiliated",
+      "name": "Humiliated",
+      "means": "Being made to feel small, maybe in front of others. That really hurts.",
+      "words": [
+       "humiliated",
+       "mocked",
+       "degraded"
+      ]
+     },
+     {
+      "id": "anger.mistreated.used",
+      "name": "Used",
+      "means": "Feeling like someone wanted your help more than your company.",
+      "words": [
+       "used",
+       "exploited",
+       "manipulated"
+      ]
+     }
+    ],
+    "starters": [
+     "I wasn't listened to",
+     "I was spoken to badly",
+     "I was blamed",
+     "Someone took advantage"
+    ]
+   },
+   {
+    "id": "anger.guarded",
+    "name": "Guarded",
+    "means": "Keeping a bit of distance, because it feels safer.",
+    "ask": "What are you protecting?",
+    "words": [
+     "guarded",
+     "distant"
+    ],
+    "children": [
+     {
+      "id": "anger.guarded.defensive",
+      "name": "Defensive",
+      "means": "Feeling like you have to explain or protect yourself.",
+      "words": [
+       "defensive",
+       "attacked",
+       "criticised",
+       "criticized"
+      ]
+     },
+     {
+      "id": "anger.guarded.withdrawn",
+      "name": "Withdrawn",
+      "means": "You've gone quiet and need some space.",
+      "words": [
+       "withdrawn",
+       "shut down",
+       "closed off"
+      ]
+     },
+     {
+      "id": "anger.guarded.suspicious",
+      "name": "Suspicious",
+      "means": "Something feels a bit off, and you're not sure what to trust.",
+      "words": [
+       "suspicious",
+       "distrustful",
+       "mistrust"
+      ]
+     }
+    ],
+    "starters": [
+     "My time",
+     "My feelings",
+     "Something private",
+     "I've been hurt before"
+    ]
+   }
+  ],
+  "more": [
+   "What felt unfair about it?",
+   "What do you wish had happened?",
+   "Is there another feeling underneath?",
+   "What would help you feel a bit calmer right now?"
+  ]
+ },
+ {
+  "id": "fear",
+  "name": "Fear",
+  "color": "#B7A0F2",
+  "means": "Something feels uncertain or unsafe, and your body is trying to look after you.",
+  "children": [
+   {
+    "id": "fear.anxious",
+    "name": "Anxious",
+    "means": "Your mind keeps running ahead to what might happen.",
+    "ask": "What's on your mind?",
+    "words": [
+     "anxious",
+     "anxiety",
+     "scared",
+     "afraid"
+    ],
+    "children": [
+     {
+      "id": "fear.anxious.worried",
+      "name": "Worried",
+      "means": "One thought keeps coming back, like a song you can't switch off.",
+      "words": [
+       "worried",
+       "worry",
+       "concerned"
+      ]
+     },
+     {
+      "id": "fear.anxious.nervous",
+      "name": "Nervous",
+      "means": "Butterflies before something that matters to you.",
+      "words": [
+       "nervous",
+       "butterflies",
+       "apprehensive"
+      ]
+     },
+     {
+      "id": "fear.anxious.on-edge",
+      "name": "On edge",
+      "means": "Tense and alert, like waiting for the phone to ring.",
+      "words": [
+       "on edge",
+       "tense",
+       "wired",
+       "agitated"
+      ]
+     }
+    ],
+    "starters": [
+     "Something coming up",
+     "Something I said or did",
+     "Health or money",
+     "I can't tell what it is"
+    ]
+   },
+   {
+    "id": "fear.overwhelmed",
+    "name": "Overwhelmed",
+    "means": "Too much, all at once.",
+    "ask": "What's on your plate?",
+    "words": [
+     "overwhelmed",
+     "stressed",
+     "stress",
+     "too much"
+    ],
+    "children": [
+     {
+      "id": "fear.overwhelmed.swamped",
+      "name": "Swamped",
+      "means": "The list keeps growing faster than you can tick things off.",
+      "words": [
+       "swamped",
+       "busy",
+       "overworked",
+       "burnt out",
+       "burned out"
+      ]
+     },
+     {
+      "id": "fear.overwhelmed.panicky",
+      "name": "Panicky",
+      "means": "Your heart is racing and it feels urgent. Try one slow breath out. You can come back to this.",
+      "words": [
+       "panicky",
+       "panic",
+       "panicking"
+      ]
+     },
+     {
+      "id": "fear.overwhelmed.frozen",
+      "name": "Frozen",
+      "means": "You want to do something, and your body won't move yet. That's a natural response.",
+      "words": [
+       "frozen",
+       "paralysed",
+       "paralyzed"
+      ]
+     }
+    ],
+    "starters": [
+     "Too much to do",
+     "Too many people need me",
+     "Big feelings",
+     "I don't know where to start"
+    ]
+   },
+   {
+    "id": "fear.insecure",
+    "name": "Insecure",
+    "means": "Doubting yourself, even if others don't see it.",
+    "ask": "What's making you doubt yourself?",
+    "words": [
+     "insecure"
+    ],
+    "children": [
+     {
+      "id": "fear.insecure.inadequate",
+      "name": "Inadequate",
+      "means": "Worrying that you're not doing enough, even when you're trying hard.",
+      "words": [
+       "inadequate",
+       "not good enough",
+       "failure",
+       "imposter",
+       "worthless"
+      ]
+     },
+     {
+      "id": "fear.insecure.self-conscious",
+      "name": "Self-conscious",
+      "means": "Feeling watched, like everyone noticed that one thing.",
+      "words": [
+       "self-conscious",
+       "shy",
+       "watched"
+      ]
+     },
+     {
+      "id": "fear.insecure.uncertain",
+      "name": "Uncertain",
+      "means": "Not knowing yet, and finding that uncomfortable.",
+      "words": [
+       "uncertain",
+       "hesitant",
+       "indecisive"
+      ]
+     }
+    ],
+    "starters": [
+     "Comparing myself",
+     "Something someone said",
+     "Something new",
+     "How I look"
+    ]
+   },
+   {
+    "id": "fear.threatened",
+    "name": "Threatened",
+    "means": "Something you care about feels at risk.",
+    "ask": "What feels at risk?",
+    "words": [
+     "threatened",
+     "unsafe",
+     "in danger"
+    ],
+    "children": [
+     {
+      "id": "fear.threatened.exposed",
+      "name": "Exposed",
+      "means": "Feeling a bit too seen, like you shared more than you meant to.",
+      "words": [
+       "exposed",
+       "vulnerable"
+      ]
+     },
+     {
+      "id": "fear.threatened.cornered",
+      "name": "Cornered",
+      "means": "Pressed for an answer, or left with no good options.",
+      "words": [
+       "cornered",
+       "pressured",
+       "forced"
+      ]
+     },
+     {
+      "id": "fear.threatened.wary",
+      "name": "Wary",
+      "means": "Going slowly, because something tells you to.",
+      "words": [
+       "wary",
+       "cautious",
+       "careful"
+      ]
+     }
+    ],
+    "starters": [
+     "My job or money",
+     "A relationship",
+     "My safety",
+     "My place in things"
+    ]
+   },
+   {
+    "id": "fear.rejected",
+    "name": "Rejected",
+    "means": "You reached out, or hoped, and it didn't go the way you wanted.",
+    "ask": "What happened?",
+    "words": [
+     "rejected",
+     "rejection"
+    ],
+    "children": [
+     {
+      "id": "fear.rejected.excluded",
+      "name": "Excluded",
+      "means": "Finding out there was a plan, and you weren't in it.",
+      "words": [
+       "excluded",
+       "left out",
+       "ignored"
+      ]
+     },
+     {
+      "id": "fear.rejected.abandoned",
+      "name": "Abandoned",
+      "means": "The ache of being left when you needed someone close.",
+      "words": [
+       "abandoned",
+       "deserted"
+      ]
+     },
+     {
+      "id": "fear.rejected.unwanted",
+      "name": "Unwanted",
+      "means": "Feeling like you don't quite fit here. The feeling is real, and it isn't the whole story.",
+      "words": [
+       "unwanted",
+       "unloved",
+       "burden"
+      ]
+     }
+    ],
+    "starters": [
+     "Someone said no",
+     "Someone went quiet",
+     "I wasn't chosen",
+     "I wasn't invited"
+    ]
+   }
+  ],
+  "more": [
+   "What's the part that worries you most?",
+   "What do you know for sure right now?",
+   "What has helped you before?",
+   "What's one small thing that would make it easier?"
+  ]
+ },
+ {
+  "id": "sadness",
+  "name": "Sadness",
+  "color": "#7DB3F5",
+  "means": "Something hurts, or something is missing.",
+  "children": [
+   {
+    "id": "sadness.hurt",
+    "name": "Hurt",
+    "means": "Something landed in a tender spot.",
+    "ask": "What hurt?",
+    "words": [
+     "hurt",
+     "upset",
+     "sad"
+    ],
+    "children": [
+     {
+      "id": "sadness.hurt.let-down",
+      "name": "Let down",
+      "means": "You were counting on someone or something, and it didn't come through.",
+      "words": [
+       "let down",
+       "disappointed"
+      ]
+     },
+     {
+      "id": "sadness.hurt.betrayed",
+      "name": "Betrayed",
+      "means": "Someone you trusted broke that trust. That's a hard one.",
+      "words": [
+       "betrayed",
+       "backstabbed",
+       "lied to"
+      ]
+     },
+     {
+      "id": "sadness.hurt.wounded",
+      "name": "Wounded",
+      "means": "It touched something that was already sore.",
+      "words": [
+       "wounded",
+       "pained",
+       "stung"
+      ]
+     }
+    ],
+    "starters": [
+     "Something someone said",
+     "Something someone did",
+     "Something they didn't do",
+     "An old memory"
+    ]
+   },
+   {
+    "id": "sadness.lonely",
+    "name": "Lonely",
+    "means": "Missing company, or missing being understood.",
+    "ask": "What feels missing?",
+    "words": [
+     "lonely",
+     "alone"
+    ],
+    "children": [
+     {
+      "id": "sadness.lonely.isolated",
+      "name": "Isolated",
+      "means": "Feeling far away from everyone, even in a full room.",
+      "words": [
+       "isolated",
+       "disconnected",
+       "cut off"
+      ]
+     },
+     {
+      "id": "sadness.lonely.unseen",
+      "name": "Unseen",
+      "means": "You're here, and it feels like nobody has really noticed.",
+      "words": [
+       "unseen",
+       "invisible",
+       "unheard",
+       "misunderstood"
+      ]
+     },
+     {
+      "id": "sadness.lonely.homesick",
+      "name": "Homesick",
+      "means": "Missing a place, a person or a time that felt like home.",
+      "words": [
+       "homesick",
+       "miss home"
+      ]
+     }
+    ],
+    "starters": [
+     "Someone to talk to",
+     "A certain person",
+     "Feeling understood",
+     "A place I belong"
+    ]
+   },
+   {
+    "id": "sadness.grieving",
+    "name": "Grieving",
+    "means": "Missing someone or something you loved.",
+    "ask": "Who or what are you missing?",
+    "words": [
+     "grieving",
+     "grief",
+     "loss",
+     "mourning"
+    ],
+    "children": [
+     {
+      "id": "sadness.grieving.heartbroken",
+      "name": "Heartbroken",
+      "means": "It hurts this much because it mattered this much.",
+      "words": [
+       "heartbroken",
+       "devastated",
+       "crushed"
+      ]
+     },
+     {
+      "id": "sadness.grieving.missing-someone",
+      "name": "Missing someone",
+      "means": "Someone's absence is loud today.",
+      "words": [
+       "missing someone",
+       "miss him",
+       "miss her",
+       "miss them"
+      ]
+     },
+     {
+      "id": "sadness.grieving.longing",
+      "name": "Longing",
+      "means": "Aching for something that isn't here right now.",
+      "words": [
+       "longing",
+       "yearning",
+       "wistful"
+      ]
+     }
+    ],
+    "starters": [
+     "A person",
+     "A pet",
+     "A relationship",
+     "A life I thought I'd have"
+    ],
+    "more": [
+     "What do you miss most?",
+     "What's a small memory you want to keep?",
+     "What do you wish you could tell them?",
+     "What would help you get through today?"
+    ]
+   },
+   {
+    "id": "sadness.low",
+    "name": "Low",
+    "means": "Everything feels a bit grey or heavy.",
+    "ask": "How long has it felt like this?",
+    "words": [
+     "low",
+     "down",
+     "depressed",
+     "gloomy",
+     "blue",
+     "unhappy",
+     "bad"
+    ],
+    "children": [
+     {
+      "id": "sadness.low.numb",
+      "name": "Numb",
+      "means": "Not feeling much at all. That's a feeling too.",
+      "words": [
+       "numb",
+       "empty",
+       "flat",
+       "nothing",
+       "hollow"
+      ]
+     },
+     {
+      "id": "sadness.low.drained",
+      "name": "Drained",
+      "means": "Running on empty, like a phone at two percent.",
+      "words": [
+       "drained",
+       "tired",
+       "exhausted",
+       "weary",
+       "fatigued"
+      ]
+     },
+     {
+      "id": "sadness.low.hopeless",
+      "name": "Hopeless",
+      "means": "It's hard to see it getting better right now. You don't have to work that out alone.",
+      "words": [
+       "hopeless",
+       "despair",
+       "pointless",
+       "defeated"
+      ]
+     }
+    ],
+    "starters": [
+     "Just today",
+     "A few days",
+     "A while now",
+     "It comes and goes"
+    ],
+    "more": [
+     "What feels heaviest right now?",
+     "Have you been able to rest?",
+     "What's one small thing that might feel nice?",
+     "Who could you tell about this?"
+    ]
+   },
+   {
+    "id": "sadness.guilty",
+    "name": "Guilty",
+    "means": "Something you did, or didn't do, is sitting heavily with you.",
+    "ask": "What's weighing on you?",
+    "words": [
+     "guilty",
+     "guilt"
+    ],
+    "children": [
+     {
+      "id": "sadness.guilty.ashamed",
+      "name": "Ashamed",
+      "means": "Wanting to hide something about yourself, even something small, like a task you kept putting off.",
+      "words": [
+       "ashamed",
+       "shame"
+      ],
+      "ask": "What are you feeling ashamed about?"
+     },
+     {
+      "id": "sadness.guilty.remorseful",
+      "name": "Remorseful",
+      "means": "Wishing you hadn't, and wanting to make it right.",
+      "words": [
+       "remorseful",
+       "sorry"
+      ]
+     },
+     {
+      "id": "sadness.guilty.regretful",
+      "name": "Regretful",
+      "means": "Playing it back and wishing you'd chosen differently.",
+      "words": [
+       "regretful",
+       "regret"
+      ]
+     }
+    ],
+    "starters": [
+     "Something I put off",
+     "Something I said",
+     "Something I forgot",
+     "Letting someone down"
+    ],
+    "more": [
+     "What was going on for you at the time?",
+     "Is there something you'd like to put right?",
+     "What would feel kind to hear right now?",
+     "What do you want to try next time?"
+    ]
+   }
+  ],
+  "more": [
+   "What do you miss, or wish was different?",
+   "When did you start to feel this way?",
+   "What would feel kind right now?",
+   "Is there someone you'd like near you?"
+  ]
+ },
+ {
+  "id": "calm",
+  "name": "Calm",
+  "color": "#7CCFA6",
+  "means": "There's some space to breathe.",
+  "children": [
+   {
+    "id": "calm.peaceful",
+    "name": "Peaceful",
+    "means": "Quiet, soft and unhurried.",
+    "ask": "What's helping you feel this way?",
+    "words": [
+     "peaceful",
+     "calm",
+     "serene",
+     "okay",
+     "ok"
+    ],
+    "children": [
+     {
+      "id": "calm.peaceful.relieved",
+      "name": "Relieved",
+      "means": "A long breath out. It's over, or it went okay.",
+      "words": [
+       "relieved",
+       "relief"
+      ]
+     },
+     {
+      "id": "calm.peaceful.rested",
+      "name": "Rested",
+      "means": "Your body has had what it needed.",
+      "words": [
+       "rested",
+       "refreshed",
+       "recharged",
+       "relaxed"
+      ]
+     },
+     {
+      "id": "calm.peaceful.still",
+      "name": "Still",
+      "means": "Nothing to do, nowhere to go, and that's nice.",
+      "words": [
+       "still",
+       "quiet",
+       "tranquil"
+      ]
+     }
+    ],
+    "starters": [
+     "Rest",
+     "Being outdoors",
+     "Being alone for a bit",
+     "Someone's company"
+    ]
+   },
+   {
+    "id": "calm.safe",
+    "name": "Safe",
+    "means": "You can let your shoulders drop.",
+    "ask": "What makes this feel safe?",
+    "words": [
+     "safe",
+     "secure"
+    ],
+    "children": [
+     {
+      "id": "calm.safe.protected",
+      "name": "Protected",
+      "means": "Knowing someone or something is looking out for you.",
+      "words": [
+       "protected",
+       "sheltered"
+      ]
+     },
+     {
+      "id": "calm.safe.supported",
+      "name": "Supported",
+      "means": "Someone's got you, and you can feel it.",
+      "words": [
+       "supported",
+       "helped",
+       "understood"
+      ]
+     },
+     {
+      "id": "calm.safe.trusting",
+      "name": "Trusting",
+      "means": "You can lean on this, and it holds.",
+      "words": [
+       "trusting",
+       "trust"
+      ]
+     }
+    ],
+    "starters": [
+     "A person",
+     "A place",
+     "Knowing what's next",
+     "Being home"
+    ]
+   },
+   {
+    "id": "calm.hopeful",
+    "name": "Hopeful",
+    "means": "A little light up ahead.",
+    "ask": "What are you hopeful about?",
+    "words": [
+     "hopeful",
+     "hope"
+    ],
+    "children": [
+     {
+      "id": "calm.hopeful.optimistic",
+      "name": "Optimistic",
+      "means": "Things might just work out.",
+      "words": [
+       "optimistic",
+       "positive"
+      ]
+     },
+     {
+      "id": "calm.hopeful.encouraged",
+      "name": "Encouraged",
+      "means": "Someone or something gave you a lift to keep going.",
+      "words": [
+       "encouraged",
+       "reassured"
+      ]
+     },
+     {
+      "id": "calm.hopeful.patient",
+      "name": "Patient",
+      "means": "It'll take the time it takes, and that's okay.",
+      "words": [
+       "patient",
+       "unhurried"
+      ]
+     }
+    ],
+    "starters": [
+     "A person",
+     "Something changing",
+     "A fresh start",
+     "Myself"
+    ]
+   },
+   {
+    "id": "calm.accepting",
+    "name": "Accepting",
+    "means": "Letting something be what it is.",
+    "ask": "What are you making peace with?",
+    "words": [
+     "accepting",
+     "acceptance"
+    ],
+    "children": [
+     {
+      "id": "calm.accepting.forgiving",
+      "name": "Forgiving",
+      "means": "Loosening your grip on something that hurt.",
+      "words": [
+       "forgiving",
+       "forgive"
+      ]
+     },
+     {
+      "id": "calm.accepting.resolved",
+      "name": "Resolved",
+      "means": "You've decided, and it sits right with you.",
+      "words": [
+       "resolved",
+       "settled",
+       "decided",
+       "determined"
+      ]
+     },
+     {
+      "id": "calm.accepting.compassionate",
+      "name": "Compassionate",
+      "means": "Feeling for someone, and that someone can be you.",
+      "words": [
+       "compassionate",
+       "kind",
+       "empathetic",
+       "sympathetic"
+      ]
+     }
+    ],
+    "starters": [
+     "Something I can't change",
+     "Someone as they are",
+     "Myself",
+     "A decision"
+    ]
+   },
+   {
+    "id": "calm.present",
+    "name": "Present",
+    "means": "Right here, noticing what's around you.",
+    "ask": "What do you notice right now?",
+    "words": [
+     "present",
+     "mindful",
+     "aware"
+    ],
+    "children": [
+     {
+      "id": "calm.present.focused",
+      "name": "Focused",
+      "means": "One thing at a time, and the rest can wait.",
+      "words": [
+       "focused",
+       "in the zone",
+       "concentrated"
+      ]
+     },
+     {
+      "id": "calm.present.clear",
+      "name": "Clear",
+      "means": "The fog has lifted and you can see what matters.",
+      "words": [
+       "clear",
+       "clear-headed",
+       "lucid"
+      ]
+     },
+     {
+      "id": "calm.present.balanced",
+      "name": "Balanced",
+      "means": "Steady on your feet, with room for whatever comes.",
+      "words": [
+       "balanced",
+       "grounded",
+       "centred",
+       "centered",
+       "steady"
+      ]
+     }
+    ],
+    "starters": [
+     "A sound",
+     "The light",
+     "My breath",
+     "The person with me"
+    ]
+   }
+  ],
+  "more": [
+   "What helped you get here?",
+   "How does it feel in your body?",
+   "What would you like to keep from this moment?",
+   "How could you come back here another day?"
+  ]
+ },
+ {
+  "id": "disgust",
+  "name": "Disgust",
+  "color": "#C5CF63",
+  "means": "Something feels wrong to you, and you'd like some distance.",
+  "children": [
+   {
+    "id": "disgust.repelled",
+    "name": "Repelled",
+    "means": "A strong urge to step back.",
+    "ask": "What put you off?",
+    "words": [
+     "repelled",
+     "disgusted",
+     "grossed out"
+    ],
+    "children": [
+     {
+      "id": "disgust.repelled.queasy",
+      "name": "Queasy",
+      "means": "You can feel it in your stomach.",
+      "words": [
+       "queasy",
+       "sick to my stomach",
+       "revolted"
+      ]
+     },
+     {
+      "id": "disgust.repelled.horrified",
+      "name": "Horrified",
+      "means": "You wish you could unsee it.",
+      "words": [
+       "horrified",
+       "horror"
+      ]
+     },
+     {
+      "id": "disgust.repelled.uneasy",
+      "name": "Uneasy",
+      "means": "Something isn't sitting right, even if you can't say what.",
+      "words": [
+       "uneasy",
+       "uncomfortable",
+       "creeped out",
+       "weird"
+      ]
+     }
+    ],
+    "starters": [
+     "Something I saw",
+     "Something I heard",
+     "The way someone acted",
+     "Something about myself"
+    ]
+   },
+   {
+    "id": "disgust.disapproving",
+    "name": "Disapproving",
+    "means": "It goes against something you believe in.",
+    "ask": "What feels wrong about it?",
+    "words": [
+     "disapproving"
+    ],
+    "children": [
+     {
+      "id": "disgust.disapproving.judgmental",
+      "name": "Judgmental",
+      "means": "Having strong opinions about someone. We all do it sometimes.",
+      "words": [
+       "judgmental",
+       "judgemental",
+       "critical"
+      ]
+     },
+     {
+      "id": "disgust.disapproving.appalled",
+      "name": "Appalled",
+      "means": "You can't believe that happened.",
+      "words": [
+       "appalled",
+       "outraged"
+      ]
+     },
+     {
+      "id": "disgust.disapproving.offended",
+      "name": "Offended",
+      "means": "Something you care about wasn't treated with care.",
+      "words": [
+       "offended"
+      ]
+     }
+    ],
+    "starters": [
+     "How someone was treated",
+     "Something dishonest",
+     "Something careless",
+     "A choice someone made"
+    ]
+   },
+   {
+    "id": "disgust.contemptuous",
+    "name": "Contemptuous",
+    "means": "You've lost respect for someone or something.",
+    "ask": "What changed how you see them?",
+    "words": [
+     "contemptuous",
+     "contempt",
+     "hate",
+     "hatred"
+    ],
+    "children": [
+     {
+      "id": "disgust.contemptuous.scornful",
+      "name": "Scornful",
+      "means": "You'd roll your eyes, but it bothers you more than that.",
+      "words": [
+       "scornful",
+       "disdain"
+      ]
+     },
+     {
+      "id": "disgust.contemptuous.dismissive",
+      "name": "Dismissive",
+      "means": "You'd rather not give this any more of your energy.",
+      "words": [
+       "dismissive",
+       "indifferent",
+       "dont care"
+      ]
+     },
+     {
+      "id": "disgust.contemptuous.superior",
+      "name": "Superior",
+      "means": "Feeling above it all. Sometimes there's a hurt just behind that.",
+      "words": [
+       "superior",
+       "smug",
+       "arrogant"
+      ]
+     }
+    ],
+    "starters": [
+     "How they treated someone",
+     "Broken promises",
+     "It kept happening",
+     "Something I found out"
+    ]
+   },
+   {
+    "id": "disgust.disillusioned",
+    "name": "Disillusioned",
+    "means": "Something you believed in turned out differently.",
+    "ask": "What did you hope for?",
+    "words": [
+     "disillusioned"
+    ],
+    "children": [
+     {
+      "id": "disgust.disillusioned.cynical",
+      "name": "Cynical",
+      "means": "It's hard to expect good things after a few let-downs.",
+      "words": [
+       "cynical",
+       "sceptical",
+       "skeptical"
+      ]
+     },
+     {
+      "id": "disgust.disillusioned.jaded",
+      "name": "Jaded",
+      "means": "You've seen this before, and it's lost its shine.",
+      "words": [
+       "jaded",
+       "over it"
+      ]
+     },
+     {
+      "id": "disgust.disillusioned.fed-up",
+      "name": "Fed up",
+      "means": "You've had enough, and that's fair.",
+      "words": [
+       "fed up",
+       "sick of",
+       "had enough",
+       "done with"
+      ]
+     }
+    ],
+    "starters": [
+     "A person",
+     "A job",
+     "An idea",
+     "A plan"
+    ]
+   },
+   {
+    "id": "disgust.embarrassed",
+    "name": "Embarrassed",
+    "means": "That hot-faced wish to disappear for a minute. Everyone knows this one.",
+    "ask": "What happened?",
+    "words": [
+     "embarrassed",
+     "embarrassing"
+    ],
+    "children": [
+     {
+      "id": "disgust.embarrassed.awkward",
+      "name": "Awkward",
+      "means": "Not quite sure what to do with your hands.",
+      "words": [
+       "awkward",
+       "out of place"
+      ]
+     },
+     {
+      "id": "disgust.embarrassed.mortified",
+      "name": "Mortified",
+      "means": "So embarrassed it's still playing in your head. It does fade.",
+      "words": [
+       "mortified"
+      ]
+     },
+     {
+      "id": "disgust.embarrassed.cringing",
+      "name": "Cringing",
+      "means": "Remembering that thing and wincing. It's a very human feeling.",
+      "words": [
+       "cringing",
+       "cringe"
+      ]
+     }
+    ],
+    "starters": [
+     "Something I said",
+     "Something I did",
+     "Someone else's comment",
+     "I was put on the spot"
+    ],
+    "more": [
+     "Is it as big as it feels right now?",
+     "What would feel kind to hear?",
+     "Has anyone else felt like this before?",
+     "What would help you let it go?"
+    ]
+   }
+  ],
+  "more": [
+   "What bothered you most?",
+   "What matters to you here?",
+   "What would help you shake it off?",
+   "Is there something you want to do about it?"
+  ]
+ }
+]
