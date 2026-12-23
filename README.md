@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # What The Feels
 
 Version 1.0.0. See `CHANGELOG.md`.
@@ -39,3 +40,6 @@ Face ID, the app-switcher blur and reminders need a real build rather than Expo 
 
 After editing feelings run `npm run sync-feelings`. Before every release run `npm run check`.
 Never change a feeling's `id` once people have used the app: their past entries point to it.
+=======
+# What-the-feels
+>>>>>>> 5371fba623a9e5cf6ef97f21b89d84e1e238023e
