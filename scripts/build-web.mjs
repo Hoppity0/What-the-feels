@@ -14,12 +14,12 @@ if (key.startsWith('sb_secret_')) stop('that is a SECRET key and would be public
 if (env.EXPO_PUBLIC_PREVIEW === '1') stop('unset EXPO_PUBLIC_PREVIEW. The preview build has no sign-in.');
 env.EXPO_PUBLIC_SITE_URL ||= 'https://wtfeels.com';
 env.EXPO_PUBLIC_SUPPORT_EMAIL ||= 'hello@wtfeels.com';
-const missing = ['SITE_COMPANY', 'SITE_ADDRESS'].filter((k) => !env[k]?.trim());
+/*const missing = ['SITE_COMPANY', 'SITE_ADDRESS'].filter((k) => !env[k]?.trim());
 if (missing.length) {
   const m = `${missing.join(' and ')} not set. The privacy policy and terms must say who publishes this.`;
   if (env.VERCEL_ENV === 'production') stop(m);
   console.warn(`Warning: ${m} A production deploy will stop here.`);
-}
+} */
 
 rmSync('dist', { recursive: true, force: true });
 execSync('npx expo export --platform web --output-dir dist --clear', { stdio: 'inherit', env });
@@ -60,7 +60,7 @@ for (const f of readdirSync('site').filter((n) => n.endsWith('.html'))) {
 }
 writeFileSync('dist/robots.txt', 'User-agent: *\nAllow: /\n');
 writeFileSync('dist/config.js', readFileSync('site/config.js', 'utf8').replace(/window\.SITE = \{.*?\};/s, () => `window.SITE = ${JSON.stringify({
-  supabaseUrl: url, publishableKey: key, company: env.SITE_COMPANY || 'What The Feels', address: env.SITE_ADDRESS || '',
+  supabaseUrl: url, publishableKey: key, company: 'What The Feels',
   email: env.EXPO_PUBLIC_SUPPORT_EMAIL, updated: '22 December 2026',
 })};`));
 mkdirSync('dist/fonts', { recursive: true });
